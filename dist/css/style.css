@@ -1,0 +1,13 @@
+body {
+  background: grey;
+}
+
+h1 {
+  color: white;
+}
+
+.example {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+}

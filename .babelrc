@@ -1,0 +1,3 @@
+{
+  "presets": ["@babel/preset-env"]  // Babel preset to transpile modern JavaScript
+}
